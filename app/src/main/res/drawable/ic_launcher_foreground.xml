@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Character Backpack -->
+    <path
+        android:fillColor="#AD1457"
+        android:pathData="M28,48h12v28c0,4 -2,6 -6,6h-4c-4,0 -6,-2 -6,-6v-22c0,-4 2,-6 6,-6z" />
+
+    <!-- Character Body -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M40,38c0,-10 8,-18 20,-18s20,8 20,18v38c0,10 -8,18 -20,18s-20,-8 -20,-18v-38z" />
+
+    <!-- Character Visor -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M54,45h18c4,0 7,3 7,7v6c0,4 -3,7 -7,7h-18c-4,0 -7,-3 -7,-7v-6c0,-4 3,-7 7,-7z" />
+
+    <!-- Visor Reflection -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M60,48h8c2,0 3,1 3,3v1c0,2 -1,3 -3,3h-8c-2,0 -3,-1 -3,-3v-1c0,-2 1,-3 3,-3z" />
+
+</vector>
